@@ -1,0 +1,183 @@
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - nova instància creada (Singleton)
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I1 nom=EETAC
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I2 nom=UAB
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E2 nom=Anna
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E3 nom=Marc
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op2 idEstudiant=E2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op3 idEstudiant=E3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E9 nom=Test
+2026-06-12 19:07:29 ERROR [MathManagerImpl] - afegirEstudiant - ERROR: institut no existeix id=I_NOEXISTEIX
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op9 idEstudiant=E_NOEXISTEIX
+2026-06-12 19:07:29 ERROR [MathManagerImpl] - requerirOperacio - ERROR: estudiant no existeix id=E_NOEXISTEIX
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=3
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=2
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=3 2 +
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op2 resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=1
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=4 2 *
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=8.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op3 resultat=8.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=0
+2026-06-12 19:07:29 ERROR [MathManagerImpl] - processarOperacio - ERROR: no hi ha operacions pendents
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - clear - totes les estructures netes
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - instància resetejada
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - nova instància creada (Singleton)
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I1 nom=EETAC
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I2 nom=UAB
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E2 nom=Anna
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E3 nom=Marc
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op2 idEstudiant=E2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op3 idEstudiant=E3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=3
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=2
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=3 2 +
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op2 resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=1
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=4 2 *
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=8.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op3 resultat=8.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatInstitutsPorOperacions - INICI
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatInstitutsPorOperacions - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - clear - totes les estructures netes
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - instància resetejada
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - nova instància creada (Singleton)
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I1 nom=EETAC
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I2 nom=UAB
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E2 nom=Anna
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E3 nom=Marc
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op2 idEstudiant=E2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op3 idEstudiant=E3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=3
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=2
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=3 2 +
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op2 resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - clear - totes les estructures netes
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - instància resetejada
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - nova instància creada (Singleton)
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I1 nom=EETAC
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I2 nom=UAB
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirInstitut - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E2 nom=Anna
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E3 nom=Marc
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op2 idEstudiant=E2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op3 idEstudiant=E3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=3
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=3
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=2
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=3 2 +
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op2 resultat=5.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=1
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=4 2 *
+2026-06-12 19:07:29 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=8.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - processarOperacio - FI - id=op3 resultat=8.0
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatOperacionsPerInstitut - INICI - id=I1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatOperacionsPerInstitut - FI - total=2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatOperacionsPerInstitut - INICI - id=I2
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatOperacionsPerInstitut - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatOperacionsPerEstudiant - INICI - id=E1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - llistatOperacionsPerEstudiant - FI - total=1
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - clear - totes les estructures netes
+2026-06-12 19:07:29 INFO  [MathManagerImpl] - MathManagerImpl - instància resetejada
+2026-06-12 19:14:17 INFO  [MathManagerImpl] - MathManagerImpl - nova instància creada (Singleton)
+2026-06-12 19:14:17 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I1 nom=EETAC
+2026-06-12 19:14:17 INFO  [MathManagerImpl] - afegirInstitut - FI - total=1
+2026-06-12 19:14:50 INFO  [MathManagerImpl] - afegirInstitut - INICI - id=I2 nom=UAB
+2026-06-12 19:14:50 INFO  [MathManagerImpl] - afegirInstitut - FI - total=2
+2026-06-12 19:15:23 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:15:23 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:15:27 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:15:27 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:15:48 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E1 nom=Izan
+2026-06-12 19:15:48 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=1
+2026-06-12 19:15:59 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E2 nom=Anna
+2026-06-12 19:15:59 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=2
+2026-06-12 19:16:14 INFO  [MathManagerImpl] - afegirEstudiant - INICI - id=E3 nom=Marc
+2026-06-12 19:16:14 INFO  [MathManagerImpl] - afegirEstudiant - FI - total=3
+2026-06-12 19:16:42 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:16:42 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=1
+2026-06-12 19:16:46 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:16:46 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=2
+2026-06-12 19:16:47 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op1 idEstudiant=E1
+2026-06-12 19:16:47 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=3
+2026-06-12 19:17:06 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op2 idEstudiant=E2
+2026-06-12 19:17:06 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=4
+2026-06-12 19:17:10 INFO  [MathManagerImpl] - requerirOperacio - INICI - id=op3 idEstudiant=E3
+2026-06-12 19:17:10 INFO  [MathManagerImpl] - requerirOperacio - FI - pendents=5
+2026-06-12 19:17:21 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=5
+2026-06-12 19:17:21 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:17:21 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:17:21 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:17:35 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=4
+2026-06-12 19:17:35 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:17:35 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:17:35 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:17:36 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=3
+2026-06-12 19:17:36 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=5 1 2 + 4 * + 3 -
+2026-06-12 19:17:36 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=14.0
+2026-06-12 19:17:36 INFO  [MathManagerImpl] - processarOperacio - FI - id=op1 resultat=14.0
+2026-06-12 19:17:40 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=2
+2026-06-12 19:17:40 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=3 2 +
+2026-06-12 19:17:40 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=5.0
+2026-06-12 19:17:40 INFO  [MathManagerImpl] - processarOperacio - FI - id=op2 resultat=5.0
+2026-06-12 19:17:53 INFO  [MathManagerImpl] - processarOperacio - INICI - pendents=1
+2026-06-12 19:17:53 INFO  [ReversePolishNotationImpl] - calcular - inici - expressio=4 2 *
+2026-06-12 19:17:53 INFO  [ReversePolishNotationImpl] - calcular - fi - resultat=8.0
+2026-06-12 19:17:53 INFO  [MathManagerImpl] - processarOperacio - FI - id=op3 resultat=8.0
+2026-06-12 19:18:13 INFO  [MathManagerImpl] - llistatOperacionsPerEstudiant - INICI - id=I1
+2026-06-12 19:18:13 ERROR [MathManagerImpl] - llistatOperacionsPerEstudiant - ERROR: estudiant no existeix
+2026-06-12 19:18:14 INFO  [MathManagerImpl] - llistatOperacionsPerEstudiant - INICI - id=I1
+2026-06-12 19:18:14 ERROR [MathManagerImpl] - llistatOperacionsPerEstudiant - ERROR: estudiant no existeix
